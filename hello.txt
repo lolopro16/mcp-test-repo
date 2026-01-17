@@ -1,0 +1,6 @@
+Hello from Agent Zero MCP Test! 🚀
+
+Dépôt créé: 2026-01-17
+Fichier ajouté via GitHub API/MCP Gateway.
+
+Repo: https://github.com/lolopro16/mcp-test-repo
